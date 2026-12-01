@@ -14,7 +14,7 @@ Every page is published in American English at https://ezily.io/ and in Traditio
 
 - [Conversion Best Practices: Checkout for Every Entry | Ezily](https://ezily.io/conversion-best-practices/): Group buys, creator picks, and flash sales bring shoppers with different questions. Why campaign traffic stalls, and how to give each entry its own checkout.
 - [Engagement Best Practices: Make Interactions Count | Ezily](https://ezily.io/engagement-best-practices/): Customers browse, ask, and show up, yet their preferences go unrecorded. Four common engagement problems, and six practices that make every interaction count.
-- [Why E-commerce Brands Need a LINE Mini App | Ezily](https://ezily.io/line-mini-app/): No extra download, no new account. Customers browse and buy inside LINE. How a LINE Mini App differs from LIFF, how brands use it, and what building one takes.
+- [Why E-commerce Brands Need a LINE Mini App | Ezily](https://ezily.io/line-mini-app/): No extra download, no new account: customers browse and buy inside LINE. How a Mini App differs from LIFF, how brands use it, and what building one takes.
 - [Ezily Touchpoints | From first touch to checkout](https://ezily.io/touchpoints/): Quiz, in-store scan, or group buy link: Touchpoints fits the interaction, product details, and checkout to each way customers arrive. No site rebuild.
 
 ### Orchestrate
@@ -27,17 +27,17 @@ Every page is published in American English at https://ezily.io/ and in Traditio
 - [5 Reasons Taiwan Brands Should Build a LINE Mini App](https://ezily.io/blog/5-reasons-why-e-commerce-businesses-in-taiwan-should-build-a-line-mini-app/): No download, no sign-up, service messages that don't depend on friend status, and online and offline behavior tied back to one person. Five reasons, one post.
 - [LINE Broadcasts Getting Pricey? Close the Sale in the Chat](https://ezily.io/blog/conversational-commerce/): LINE broadcasts keep costing more and still miss the people ready to buy. In 2026, answer questions and check out inside each LINE conversation.
 - [E-commerce Repeat Purchases: 5 Things Brands Should Rethink](https://ezily.io/blog/ecommerce-repeat-purchase-lead-nurturing/): More repeat purchases without leaning on discounts: lead nurturing, second-purchase paths, CRM segmentation, and six steps you can start on now.
-- [Reverse Logistics Isn't a Cost: Turn Returns Into a Trust and First-Party-Data Touchpoint](https://ezily.io/blog/ecommerce-returns-reverse-logistics/): Returns aren't year-end bleeding. For small e-commerce brands, reverse logistics and returns-exchanges are the one trust touchpoint where you can take a complaint face to face and bind first-party data over LINE—three moves that turn a ~30% return rate into repeat-purchase and retention assets.
-- [LINE Chatbot Not Smart Enough? Find Where It's Stuck](https://ezily.io/blog/line-chatbot-visibility-layers-2026/): LINE chatbot can't answer cross-channel questions? It's usually what the bot can see, not the vendor. Find your layer, then decide: new tool or new data setup.
+- [Reverse Logistics Isn't a Cost: Turn Returns Into a Trust and First-Party-Data Touchpoint](https://ezily.io/blog/ecommerce-returns-reverse-logistics/): A return is the one moment an unhappy customer still talks to you. Three moves that turn returns into first-party data and repeat orders over LINE.
+- [LINE Chatbot Not Smart Enough? Find Where It's Stuck](https://ezily.io/blog/line-chatbot-visibility-layers-2026/): LINE chatbot can't answer cross-channel questions? It's usually what the bot can see, not the vendor. Find your layer, then fix the tool or the data.
 - [LINE CRM is not about more tags: a segmentation guide](https://ezily.io/blog/line-crm-tags/): What to tag, how to group tags into segments, and how to handle consent: a LINE CRM guide for Taiwan e-commerce brands, with the TAGS framework to run it.
-- [LINE Mini App for E-commerce: Five Shifts for Taiwan Brands](https://ezily.io/blog/line-mini-app-ecommerce-taiwan/): LINE Mini App is changing how Taiwan e-commerce brands work with customers. Five shifts, from task-based journeys to concrete OMO, and three openings to act on.
-- [How to run multi-channel e-commerce: five things that work](https://ezily.io/blog/mastering-multi-channel-e-commerce-key-strategies-for-success/): When products, inventory, pricing, and orders sit in different channels, bring the catalog, stock, and orders into one place first. Five steps, automation last.
+- [LINE Mini App for E-commerce: Five Shifts for Taiwan Brands](https://ezily.io/blog/line-mini-app-ecommerce-taiwan/): LINE Mini App changes how Taiwan brands work with customers. Five shifts, from task-based journeys to concrete OMO, and three openings to act on.
+- [How to run multi-channel e-commerce: five things that work](https://ezily.io/blog/mastering-multi-channel-e-commerce-key-strategies-for-success/): Products, inventory, pricing, and orders in different channels? Bring the catalog, stock, and orders into one place first. Five steps, automation last.
 - [Set a goal that actually moves revenue](https://ezily.io/blog/setting-e-commerce-goals-that-actually-move-revenue/): Specific goals work. Break a revenue goal into numbers you can see every week, track one per quarter, and review the same sheet for fifteen minutes weekly.
 - [Shopify Taiwan Case Studies: Learn Retention, Not Just Design](https://ezily.io/blog/shopify-taiwan-cases-line-retention/): Look past themes, apps, and design in Shopify Taiwan case studies. See how brands turn site traffic into LINE friends, preference data, and repeat purchases.
 
 ### Events
 
-- [Ezily Events | Online talks and in-person meetups](https://ezily.io/events/): Online talks and in-person meetups on how LINE engagement, group buys, and multichannel operations actually get done. Upcoming dates and sign-up, in one place.
+- [Ezily Events | Online talks and in-person meetups](https://ezily.io/events/): Online talks and in-person meetups on how LINE engagement, group buys, and multichannel operations get done. Upcoming dates and sign-up, in one place.
 
 ### Careers
 

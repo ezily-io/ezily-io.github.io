@@ -147,9 +147,12 @@ else if(e.key==='End')n=tabs.length-1;else return;e.preventDefault();sel(n);tabs
     proof.textContent = d.proof;
     if (avatars) {
       if (d.avatars && d.avatars.length) {
-        avatars.innerHTML = d.avatars.map(function(a) {
-          return '<span class="avatar">' + a + '</span>';
-        }).join("");
+        avatars.replaceChildren.apply(avatars, d.avatars.map(function(a) {
+          var s = document.createElement("span");
+          s.className = "avatar";
+          s.textContent = a;
+          return s;
+        }));
         avatars.style.display = "";
       } else { avatars.style.display = "none"; }
     }
