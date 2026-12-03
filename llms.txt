@@ -91,7 +91,7 @@ Every page is published in American English at https://ezily.io/ and in Traditio
 
 ### Careers
 
-- [Ezily 人才招募｜找到你的下一個題目](https://ezily.io/zh/careers/): Ezily 正在各個領域招募夥伴，一起做後 AI 時代的商務。做的事看得到結果，找到你的下一個題目。
+- [Ezily 人才招募｜找到下一個想解的題目](https://ezily.io/zh/careers/): Ezily 正在招募工程、產品設計、客戶與業務的夥伴，一起想 AI 之後怎麼做生意。你做的東西會上線，每天有品牌在用。
 - [(Senior) Customer Success Manager (Orchestrate)](https://ezily.io/zh/careers/customer-success-manage/): 負責客戶從導入到續約的整段過程。品牌把商品、庫存和訂單交給 Orchestrate，中間怎麼調整由你判斷。
 - [Full Stack Engineer](https://ezily.io/zh/careers/full-stack-engineer/): Touchpoints 和 Orchestrate 的功能從頭做到尾，上線之後也自己扛。
 - [(Senior) Customer Success Manager (Touchpoints)](https://ezily.io/zh/careers/senior-customer-success-manager-touchpoints/): 帶品牌在 LINE 裡把第一個 Touchpoints 情境做上線，一起看漏斗，再把學到的帶回產品。
