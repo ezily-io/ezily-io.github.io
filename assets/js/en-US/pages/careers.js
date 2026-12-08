@@ -47,6 +47,11 @@
       ["Give the team's effort a direction.", "Choose priorities, write clear requirements, and make informed trade-offs with engineering."],
       ["Own the launch and the learning.", "Plan rollout, enable the team, communicate with merchants, and review what happened after launch."],
     ],
+    finance: [
+      ["Write the playbook.", "Design the finance processes, policies, and controls, and document them so they can be handed off."],
+      ["Close the books on time.", "Prepare IFRS statements every month, quarter, and year, handle tax filings, and lead the annual audit."],
+      ["Make the numbers readable.", "Turn the results into clear updates and board packs that leadership and investors can act on."],
+    ],
     sales: [
       ["Find the right fit.", "Qualify customer pain, urgency, buying readiness, and the likelihood of adoption."],
       ["Make a proposal that can be delivered.", "Negotiate within the agreed guardrails and make scope, terms, and exceptions explicit."],
