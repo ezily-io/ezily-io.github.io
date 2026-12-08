@@ -43,7 +43,6 @@ Every page is published in American English at https://ezily.io/ and in Traditio
 ### Careers
 
 - [Ezily Careers | Find your next problem](https://ezily.io/careers/): Ezily is hiring across every discipline to build commerce after AI. Work you can watch land. Find your next problem to solve.
-- [(Senior) Customer Success Manager (Orchestrate)](https://ezily.io/careers/customer-success-manage/): Own the customer from onboarding through renewal as brands move their products, inventory, and orders onto Orchestrate.
 - [Full Stack Engineer](https://ezily.io/careers/full-stack-engineer/): Build features end to end across Touchpoints and Orchestrate, and stay responsible for what you ship.
 - [Sr. Accounting Manager / Controller](https://ezily.io/careers/senior-accounting-manager-controller/): Build Ezily's finance and administration function from the ground up, from IFRS reporting and Taiwan tax through the annual audit to investor updates.
 - [(Senior) Customer Success Manager (Touchpoints)](https://ezily.io/careers/senior-customer-success-manager-touchpoints/): Get brands live on their first Touchpoints use case in LINE, read the funnel with them, and bring what you learn back to the product.
@@ -95,7 +94,6 @@ Every page is published in American English at https://ezily.io/ and in Traditio
 ### Careers
 
 - [Ezily 人才招募｜找到下一個想解的題目](https://ezily.io/zh/careers/): Ezily 正在招募工程、產品設計、客戶與業務、財務的夥伴，一起想 AI 之後怎麼做生意。你做的東西會上線，每天有品牌在用。
-- [(Senior) Customer Success Manager (Orchestrate)](https://ezily.io/zh/careers/customer-success-manage/): 負責客戶從導入到續約的整段過程。品牌把商品、庫存和訂單交給 Orchestrate，中間怎麼調整由你判斷。
 - [Full Stack Engineer](https://ezily.io/zh/careers/full-stack-engineer/): Touchpoints 和 Orchestrate 的功能從頭做到尾，上線之後也自己扛。
 - [Sr. Accounting Manager / Controller](https://ezily.io/zh/careers/senior-accounting-manager-controller/): 從零建立 Ezily 的財務與行政，IFRS 報表、台灣稅務、年度查核到投資人報告，都由你負責。
 - [(Senior) Customer Success Manager (Touchpoints)](https://ezily.io/zh/careers/senior-customer-success-manager-touchpoints/): 帶品牌在 LINE 裡把第一個 Touchpoints 情境做上線，一起看漏斗，再把學到的帶回產品。
