@@ -315,3 +315,12 @@ if(n<0)return;e.preventDefault();sel(n);tabs[n].focus();history.replaceState(nul
 window.addEventListener('hashchange',function(){fromHash()});
 if(!fromHash()){var d=panels.findIndex(function(p){return p.id===list.dataset.lgDefault});sel(d<0?0:d)}
 })();
+/* Floating event button. The popover itself is native (open, light dismiss,
+   Escape, focus return); this only loads Luma's calendar on the first open. */
+(function(){
+  var panel=document.getElementById('evb-panel');if(!panel)return;
+  var frame=panel.querySelector('iframe');
+  panel.addEventListener('beforetoggle',function(e){
+    if(e.newState==='open'&&!frame.src)frame.src=frame.dataset.src;
+  });
+})();
