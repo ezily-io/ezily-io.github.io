@@ -154,6 +154,11 @@ html[lang] body.site-page main:not(.ba-page,.cj-job,.lg-page) .c-product-role{fo
 .evb .icon{width:24px;height:24px}
 .evb:active{transform:scale(.96)}
 @media(hover:hover) and (pointer:fine){.evb:hover{background:var(--purple)}}
+/* Always-on bubble. Inside the button, so a click on it opens the panel too; it
+   steps aside only while that panel is open (opacity, so the button keeps its name). */
+.evb-tip{position:absolute;right:calc(100% + 12px);top:50%;transform:translateY(-50%);padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--paper-raised);color:var(--ink);font-family:var(--font);font-size:14px;font-weight:500;line-height:1.4;white-space:nowrap;box-shadow:0 10px 28px #111b3526}
+.evb-tip::after{content:"";position:absolute;right:-6px;top:50%;width:10px;height:10px;margin-top:-5px;background:inherit;border:solid var(--line);border-width:1px 1px 0 0;transform:rotate(45deg)}
+body:has(.evb-panel:popover-open) .evb-tip{opacity:0;pointer-events:none}
 body:has(.cc-card:not([hidden])) .evb{display:none}
 .evb-panel{position:fixed;inset:auto 24px 92px auto;margin:0;width:min(calc(100vw - 48px),384px);max-height:calc(100dvh - 116px);padding:0;border:1px solid var(--line);border-radius:16px;overflow:auto;background:var(--paper-raised);color:var(--ink);font-family:var(--font);box-shadow:0 20px 55px #111b352e}
 .evb-head{display:flex;align-items:center;justify-content:space-between;padding:8px 8px 8px 20px}
